@@ -33,34 +33,6 @@ The manuscript notation is \(\xi\) and \(\eta\); the six tables here are the
 two metrics for the baseline, perturbed-KM15, and experimental-like pseudodata
 configurations.
 
-## Uploading this directory to GitHub
-
-Upload this directory as the repository root; do not upload the surrounding
-572 MB working directory. First create an empty repository on GitHub without a
-generated README, license, or `.gitignore`. Then run:
-
-```bash
-cd /Users/meilinranjan/Downloads/jacobian_analysis/paper_github_bundle
-git init
-git add .
-git commit -m "Add DVCS Jacobian study code and paper outputs"
-git branch -M main
-git remote add origin git@github.com:YOUR_USERNAME/YOUR_REPOSITORY.git
-git push -u origin main
-```
-
-Replace the final URL with the SSH or HTTPS URL shown by GitHub. Alternatively,
-with the GitHub CLI already authenticated, the create-and-upload step is:
-
-```bash
-gh repo create YOUR_REPOSITORY --public --source=. --remote=origin --push
-```
-
-No Git LFS setup is needed for the current 2.7 MB bundle. If the three 25 MB
-point-level pseudodata CSVs are added later, they remain below GitHub's usual
-per-file hard limit, but keeping them in a separate release or data archive is
-cleaner than committing them to the main source history.
-
 ## Pseudodata table regeneration
 
 The compact `xi_eta_by_baseline.csv` files are included for inspection. A full
