@@ -1,0 +1,36 @@
+{
+  "study_name": "baseline_uncertainty_km15",
+  "beam_energy": 5.75,
+  "q2": 2.5,
+  "xB_values": {"min": 0.25, "max": 0.45, "n": 20},
+  "abs_t_values": {"min": 0.10, "max": 0.60, "n": 20},
+  "selection": {
+    "abs_t_min": 0.30,
+    "abs_t_max": 0.60,
+    "xB_min": 0.25,
+    "xB_max": 0.40
+  },
+  "phi": {"n": 40, "min_deg": 0.0, "max_deg": 360.0},
+  "finite_difference": {"jacobian_rel_eps": 0.001, "training_rel_eps": 0.002},
+  "rank_tol": 0.001,
+  "cff_scales": [1.0, 1.0, 1.0, 150.0, 1.0, 1.0, 1.0, 150.0],
+  "sigma_floors": {
+    "XS":  {"rel": 0.03, "abs": 0.0},
+    "BSA": {"rel": 0.00, "abs": 0.01},
+    "BCA": {"rel": 0.00, "abs": 0.02},
+    "TSA": {"rel": 0.00, "abs": 0.02},
+    "DSA": {"rel": 0.00, "abs": 0.02}
+  },
+  "truth": {
+    "source": "KM15",
+    "variation_mode": "none"
+  },
+  "extraction": {
+    "n_replicas": 200,
+    "n_procs": 16,
+    "lbfgs_steps": 200,
+    "base_seed": 2222,
+    "min_nobs": 1,
+    "max_nobs": 5
+  }
+}

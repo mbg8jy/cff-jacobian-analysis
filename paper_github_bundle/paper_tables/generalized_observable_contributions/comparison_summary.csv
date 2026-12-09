@@ -1,0 +1,5 @@
+variation,variation_label,metric,n_entries,median_absolute_entrywise_percent_change,mean_absolute_entrywise_percent_change,maximum_absolute_entrywise_percent_change,baseline_negative_entries,varied_negative_entries,sign_changes
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,40,2.880564314652932,5.201528648797814,32.91646678909487,4,4,0
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,40,1.849167377786741,10.078902624419523,239.18769783670086,0,0,0
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,40,36.504421227923515,44.27914007516868,229.7323776076172,4,7,3
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,40,7.3593891002448375,12.57493640341816,45.84999837168077,0,0,0

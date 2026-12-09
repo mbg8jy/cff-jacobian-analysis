@@ -1,0 +1,161 @@
+variation,variation_label,metric,observable,cff_name,baseline_value,varied_value,absolute_difference,absolute_percent_change,baseline_sign,varied_sign,sign_change
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,XS,ReH,0.43999334298577625,0.44778303342884845,0.007789690443072206,1.7704109771779035,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,XS,ReE,0.21529106167546644,0.22556564576825436,0.01027458409278792,4.7724155442533,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,XS,ReHtilde,0.4136246070378707,0.41362845855729713,3.85151942644546e-06,0.000931163030659059,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,XS,ReEtilde,0.1355810288778594,0.1349433176807414,0.0006377111971180016,0.4703542983823314,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,XS,ImH,0.21806761406388425,0.2249444561613148,0.006876842097430558,3.1535366344751883,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,XS,ImE,0.17478810401331385,0.19269234333496507,0.017904239321651222,10.243396953540632,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,XS,ImHtilde,0.2055854018567165,0.21331829587308654,0.007732894016370034,3.761402291471796,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,XS,ImEtilde,0.16223092859947724,0.16973371591826628,0.007502787318789034,4.624757673249988,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BSA,ReH,0.20481333164201107,0.21119683446078338,0.006383502818772313,3.1167418485872314,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BSA,ReE,0.17260714875056546,0.1794453385706239,0.006838189820058432,3.961707188582495,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BSA,ReHtilde,0.193617502747478,0.19674853432620112,0.0031310315787231313,1.617122178673444,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BSA,ReEtilde,0.07858107070763859,0.08520475471503351,0.006623684007394923,8.429108877936246,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BSA,ImH,0.8316848888657393,0.8309041584848056,0.0007807303809337363,0.0938733396970221,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BSA,ImE,-0.8412651102048597,-0.7177538958677975,0.12351121433706225,14.681604269430068,-1,-1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BSA,ImHtilde,0.7627615508563583,0.769591214131659,0.006829663275300657,0.8953864110786577,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BSA,ImEtilde,0.04569647880448881,0.054933336620009696,0.009236857815520888,20.213500158383194,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BCA,ReH,0.663890998694179,0.6766978218725488,0.012806823178369786,1.9290551014488513,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BCA,ReE,0.08804515416268024,0.09757113826068096,0.00952598409800072,10.819430312314115,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BCA,ReHtilde,0.507982537577451,0.5192283362643701,0.011245798686919106,2.213815998587251,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BCA,ReEtilde,0.11373143266600415,0.12460254528855148,0.010871112622547335,9.558582326552242,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BCA,ImH,0.16743625554728173,0.1723586212995262,0.004922365752244473,2.9398446209605207,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BCA,ImE,0.13146145181247207,0.13675595847277855,0.0052945066603064805,4.027421413129547,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BCA,ImHtilde,0.17545897860395268,0.1830820177883545,0.007623039184401825,4.344627584780717,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,BCA,ImEtilde,0.15046745511599738,0.15925748024523267,0.008790025129235296,5.841811521607079,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,TSA,ReH,0.15036849091649387,0.15584027071275927,0.005471779796265397,3.6389138195874513,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,TSA,ReE,0.17911904309735932,0.1831019010876013,0.003982857990241978,2.223581547427715,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,TSA,ReHtilde,0.13583929222344188,0.13967170445199134,0.0038324122285494644,2.8212840083453425,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,TSA,ReEtilde,0.05202116636358764,0.06067469722761957,0.008653530864031929,16.634634455426188,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,TSA,ImH,0.26817511145566636,0.26808762309263384,8.748836303251739e-05,0.032623595291012164,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,TSA,ImE,-0.8725549997448717,-0.7463254599440406,0.12622953980083107,14.46665709757432,-1,-1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,TSA,ImHtilde,1.257951355231318,1.2623975425919045,0.004446187360586551,0.35344668473042545,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,TSA,ImEtilde,-0.33386276450720576,-0.3264683319386563,0.007394432568549436,2.2148119990151947,-1,-1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,DSA,ReH,0.4559639508516175,0.4580041277556168,0.002040176903999269,0.44744258843024093,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,DSA,ReE,0.32178768705653465,0.3249200374649301,0.0031323504083954345,0.9734214621596488,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,DSA,ReHtilde,0.9459578801339629,0.9490311502427609,0.0030732701087979875,0.32488445557034346,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,DSA,ReEtilde,0.355504712428844,0.34807013858124464,0.0074345738475993794,2.0912729389170743,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,DSA,ImH,0.2677136543979615,0.26226635889524286,0.005447295502718663,2.034746981796137,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,DSA,ImE,-0.35005613162228655,-0.23483002131364636,0.11522611030864019,32.91646678909487,-1,-1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,DSA,ImHtilde,0.13399600803600833,0.13226473450441872,0.001731273531589611,1.292033663513596,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,xi,DSA,ImEtilde,0.2526272219959302,0.2579679766509879,0.005340754655057733,2.114085177702573,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,XS,ReH,0.7941815739690146,0.794606750842485,0.0004251768734704342,0.05353648175763679,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,XS,ReE,0.5156983360657532,0.5195443500877707,0.003846014022017452,0.7457875569967076,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,XS,ReHtilde,0.580267314155208,0.5844652262453545,0.004197912090146416,0.723444520782291,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,XS,ReEtilde,0.9208139026267174,0.9338263846337597,0.013012482007042303,1.4131500371489663,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,XS,ImH,0.5370911247339856,0.536669851210728,0.0004212735232576037,0.07843613566808708,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,XS,ImE,0.33328656875048446,0.30116474267987836,0.032121826070606097,9.637899958295096,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,XS,ImHtilde,0.2906492479181837,0.29856344822548936,0.007914200307305663,2.7229385123107117,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,XS,ImEtilde,0.8226966958467828,0.8260639908805865,0.003367295033803619,0.40929969098000807,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BSA,ReH,0.32418923051536674,0.31712978386225016,0.007059446653116586,2.1775697613070353,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BSA,ReE,0.22673017156900027,0.2270823782979271,0.00035220672892682936,0.15534179967735043,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BSA,ReHtilde,0.23273525790326632,0.22924917324265284,0.003486084660613481,1.497875608543348,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BSA,ReEtilde,0.3914467142194198,0.3918478246827238,0.0004011104633039886,0.10246872658104672,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BSA,ImH,1.5684858407703148,1.5832311752407677,0.014745334470452898,0.9400999414321246,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BSA,ImE,2.4906949240976273,2.483079111058845,0.0076158130387824485,0.30577060904163683,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BSA,ImHtilde,0.6591629889302478,0.6716762638699543,0.012513274939706442,1.8983582436893447,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BSA,ImEtilde,0.3563595835724189,0.3563938736420037,3.429006958477476e-05,0.009622322834992982,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BCA,ReH,0.6099679671927671,0.6087065567191277,0.0012614104736394793,0.20679946185450063,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BCA,ReE,1.34830959474705,1.34118842621522,0.00712116853182998,0.5281552960517164,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BCA,ReHtilde,0.4514776426399572,0.454523941587057,0.0030462989470997903,0.6747397123115445,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BCA,ReEtilde,0.11612186823875122,0.11980790534750134,0.003686037108750123,3.1742833323792925,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BCA,ImH,0.0747604475575569,0.07303625253988245,0.001724195017674443,2.306293065389974,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BCA,ImE,0.05614396186696507,0.0395158867947324,0.01662807507223267,29.616853744011568,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BCA,ImHtilde,0.014671407338183248,0.018211521678705045,0.003540114340521797,24.12934396081029,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,BCA,ImEtilde,0.081389433698453,0.08931096439895077,0.007921530700497767,9.732873593698853,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,TSA,ReH,0.03427195534231523,0.0329890401726632,0.001282915169652031,3.7433381224911577,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,TSA,ReE,0.01714095837147701,0.017598537739549842,0.00045757936807283225,2.6695086596456354,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,TSA,ReHtilde,0.013562135127754447,0.013494026726021683,6.810840173276413e-05,0.5021952744990913,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,TSA,ReEtilde,0.036509526063275045,0.03785022584955356,0.0013406997862785153,3.6721917012971748,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,TSA,ImH,0.19772270982308035,0.20745148827504814,0.00972877845196779,4.920415293050035,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,TSA,ImE,0.8594149998982014,0.8580894177201408,0.0013255821780605581,0.1542423832743872,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,TSA,ImHtilde,0.6433581383656376,0.6549384337435141,0.011580295377876526,1.7999765118841373,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,TSA,ImEtilde,0.12459240420288889,0.13658759278819133,0.011995188585302435,9.627544040140055,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,DSA,ReH,0.02716854202271102,0.03240786651735643,0.005239324494645408,19.28452579555316,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,DSA,ReE,0.0620784569677087,0.06210405628086755,2.5599313158847226e-05,0.041237031990281586,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,DSA,ReHtilde,0.17542639196229529,0.17952534007528395,0.004098948112988665,2.3365629693106036,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,DSA,ReEtilde,0.1631640401938816,0.16391528757223348,0.000751247378351888,0.46042459935363794,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,DSA,ImH,0.02422289712066777,0.025532343318597193,0.0013094461979294217,5.405819920740031,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,DSA,ImE,0.013823718298341066,0.04688835185157382,0.033064633553232754,239.18769783670086,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,DSA,ImHtilde,0.06729751319270454,0.07149750280244388,0.0041999896097393435,6.240928394653739,1,1,False
+baseline_uncertainty_varied_km15,perturbed KM15 truth,eta,DSA,ImEtilde,0.14016954347777646,0.15400225108415924,0.013832707606382777,9.8685543686428,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,XS,ReH,0.43999334298577625,0.7201475591077637,0.2801542161219875,63.67237609116375,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,XS,ReE,0.21529106167546644,0.3802304101687168,0.16493934849325034,76.61226026275203,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,XS,ReHtilde,0.4136246070378707,0.46377782232602704,0.05015321528815636,12.125297778418783,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,XS,ReEtilde,0.1355810288778594,0.13726757119045127,0.0016865423125918821,1.2439368004141893,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,XS,ImH,0.21806761406388425,0.13728670429616238,0.08078090976772187,37.04397377597601,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,XS,ImE,0.17478810401331385,0.18084767596485918,0.006059571951545328,3.4668102762209507,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,XS,ImHtilde,0.2055854018567165,0.18979588205130787,0.01578951980540863,7.680272851480571,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,XS,ImEtilde,0.16223092859947724,0.20302945836300562,0.04079852976352838,25.148428919034025,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BSA,ReH,0.20481333164201107,0.31166869136094716,0.10685535971893609,52.17207242432164,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BSA,ReE,0.17260714875056546,0.2896118867382983,0.11700473798773284,67.78672774255507,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BSA,ReHtilde,0.193617502747478,0.3042951168829658,0.1106776141354878,57.16302119640341,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BSA,ReEtilde,0.07858107070763859,0.12672676257574564,0.04814569186810705,61.26881631230685,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BSA,ImH,0.8316848888657393,0.8025341489442389,0.029150739921500413,3.505022191909306,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BSA,ImE,-0.8412651102048597,-1.1438250023396097,0.30255989213475,35.96486867987102,-1,-1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BSA,ImHtilde,0.7627615508563583,0.4013092356869423,0.361452315169416,47.38732763386024,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BSA,ImEtilde,0.04569647880448881,-0.05928312843602416,0.10497960724051297,229.7323776076172,1,-1,True
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BCA,ReH,0.663890998694179,0.677213727861961,0.013322729167781988,2.006764543273932,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BCA,ReE,0.08804515416268024,-0.024746569794690632,0.11279172395737087,128.10668006664696,1,-1,True
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BCA,ReHtilde,0.507982537577451,0.5309398237615165,0.02295728618406545,4.51930617409564,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BCA,ReEtilde,0.11373143266600415,0.11783386725860033,0.0041024345925961825,3.607124694053428,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BCA,ImH,0.16743625554728173,0.20498763141134754,0.03755137586406582,22.427266867217906,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BCA,ImE,0.13146145181247207,0.20871019174089073,0.07724873992841866,58.761514393293716,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BCA,ImHtilde,0.17545897860395268,0.18630158397464577,0.010842605370693092,6.179567131282066,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BCA,ImEtilde,0.15046745511599738,0.27268722059910017,0.12221976548310279,81.22671137681031,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,TSA,ReH,0.15036849091649387,0.15782859779422054,0.007460106877726663,4.961216829574743,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,TSA,ReE,0.17911904309735932,0.162616376324788,0.01650266677257131,9.21323969088053,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,TSA,ReHtilde,0.13583929222344188,0.15834342674509685,0.022504134521654978,16.5667342293259,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,TSA,ReEtilde,0.05202116636358764,0.07520663437608405,0.023185468012496407,44.56929675595498,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,TSA,ImH,0.26817511145566636,0.2383053079930111,0.029869803462655248,11.138171361436425,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,TSA,ImE,-0.8725549997448717,-0.9610251185302029,0.08847011878533118,10.13920255011995,-1,-1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,TSA,ImHtilde,1.257951355231318,0.8295887104185302,0.42836264481278774,34.05240139305851,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,TSA,ImEtilde,-0.33386276450720576,-0.5930596085540657,0.25919684404685994,77.63574486344544,-1,-1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,DSA,ReH,0.4559639508516175,0.2701413248247036,0.1858226260269139,40.753797680682304,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,DSA,ReE,0.32178768705653465,0.15613892422055534,0.16564876283597932,51.47765731846558,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,DSA,ReHtilde,0.9459578801339629,0.6493624419958929,0.29659543813807,31.353979322638263,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,DSA,ReEtilde,0.355504712428844,0.05706070009009781,0.2984440123387462,83.94938292090325,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,DSA,ImH,0.2677136543979615,0.12288307653904466,0.14483057785891684,54.09906274097749,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,DSA,ImE,-0.35005613162228655,-0.3788180083295937,0.028761876707307177,8.216361351539325,-1,-1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,DSA,ImHtilde,0.13399600803600833,-0.03246030182231772,0.16645630985832605,124.22482751396201,1,-1,True
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,DSA,ImEtilde,0.2526272219959302,0.05051028501565668,0.2021169369802735,80.00600069280324,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,XS,ReH,0.7941815739690146,1.0715897740269442,0.27740820005792965,34.93007256156171,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,XS,ReE,0.5156983360657532,0.6909678121708397,0.17526947610508647,33.98682211042446,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,XS,ReHtilde,0.580267314155208,0.8333494191832596,0.2530821050280515,43.61474424877874,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,XS,ReEtilde,0.9208139026267174,1.2301110304717513,0.30929712784503394,33.58953714346968,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,XS,ImH,0.5370911247339856,0.7105176222678082,0.17342649753382267,32.289957801801066,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,XS,ImE,0.33328656875048446,0.41221013787162836,0.0789235691211439,23.68039294743682,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,XS,ImHtilde,0.2906492479181837,0.42391192335597333,0.13326267543778963,45.84999837168077,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,XS,ImEtilde,0.8226966958467828,1.1204296522343833,0.29773295638760044,36.18988114218092,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BSA,ReH,0.32418923051536674,0.30796161888535234,0.016227611630014405,5.005598614185059,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BSA,ReE,0.22673017156900027,0.2140296975434033,0.012700474025596958,5.601580917840858,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BSA,ReHtilde,0.23273525790326632,0.21460774432834617,0.01812751357492015,7.788898741957971,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BSA,ReEtilde,0.3914467142194198,0.3674229547071665,0.024023759512253273,6.137172350560873,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BSA,ImH,1.5684858407703148,1.4187877910622064,0.1496980497081084,9.544112278029154,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BSA,ImE,2.4906949240976273,2.3903360821359243,0.10035884196170297,4.029351045393997,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BSA,ImHtilde,0.6591629889302478,0.5879723178935731,0.07119067103667476,10.8001620588877,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BSA,ImEtilde,0.3563595835724189,0.33217160253551675,0.024187981036902173,6.7875208502668825,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BCA,ReH,0.6099679671927671,0.5569282778734822,0.05303968931928493,8.695487660341824,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BCA,ReE,1.34830959474705,1.2124025879922613,0.13590700675478873,10.079807136600968,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BCA,ReHtilde,0.4514776426399572,0.4050666705479768,0.04641097209198042,10.279794104664465,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BCA,ReEtilde,0.11612186823875122,0.10930209578161562,0.006819772457135595,5.872944140989766,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BCA,ImH,0.0747604475575569,0.07102473243944724,0.0037357151181096615,4.996913796207003,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BCA,ImE,0.05614396186696507,0.054134974139458635,0.002008987727506434,3.578279231997904,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BCA,ImHtilde,0.014671407338183248,0.012652896537410363,0.002018510800772885,13.75812663533365,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,BCA,ImEtilde,0.081389433698453,0.0754221574438065,0.005967276254646506,7.331757924198369,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,TSA,ReH,0.03427195534231523,0.033538451805851986,0.0007335035364632453,2.1402442000663906,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,TSA,ReE,0.01714095837147701,0.016270969885626606,0.0008699884858504037,5.075495004398859,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,TSA,ReHtilde,0.013562135127754447,0.012579553024424739,0.0009825821033297086,7.245039914982765,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,TSA,ReEtilde,0.036509526063275045,0.03509612051609556,0.0014134055471794887,3.8713335931282717,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,TSA,ImH,0.19772270982308035,0.1880633274584787,0.009659382364601649,4.885317611337987,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,TSA,ImE,0.8594149998982014,0.777855820118559,0.08155917977964233,9.490081018984204,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,TSA,ImHtilde,0.6433581383656376,0.5727737494664166,0.07058438889922103,10.971243649537241,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,TSA,ImEtilde,0.12459240420288889,0.11598328116981442,0.00860912303307447,6.909829767033947,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,DSA,ReH,0.02716854202271102,0.026003262479277707,0.001165279543433314,4.289076471086379,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,DSA,ReE,0.0620784569677087,0.0579705367967342,0.0041079201709744995,6.617303927369382,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,DSA,ReHtilde,0.17542639196229529,0.15854415161126242,0.016882240351032862,9.623546469941303,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,DSA,ReEtilde,0.1631640401938816,0.1551082625842204,0.008055777609661197,4.937226119240995,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,DSA,ImH,0.02422289712066777,0.023293781395536707,0.000929115725131064,3.835691992178392,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,DSA,ImE,0.013823718298341066,0.013428833677795533,0.0003948846205455332,2.856573116025678,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,DSA,ImHtilde,0.06729751319270454,0.061615234751661814,0.005682278441042722,8.44351919033275,1,1,False
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,eta,DSA,ImEtilde,0.14016954347777646,0.12981519087988816,0.010354352597888306,7.387020276291306,1,1,False

@@ -1,0 +1,4 @@
+variation,variation_label,metric,observable,cff_name,baseline_value,varied_value,absolute_difference,absolute_percent_change,baseline_sign,varied_sign,sign_change
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BSA,ImEtilde,0.04569647880448881,-0.05928312843602416,0.10497960724051297,229.7323776076172,1,-1,True
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,BCA,ReE,0.08804515416268024,-0.024746569794690632,0.11279172395737087,128.10668006664696,1,-1,True
+experimental_like_uncertainty,experimental-like uncertainty and sparsity,xi,DSA,ImHtilde,0.13399600803600833,-0.03246030182231772,0.16645630985832605,124.22482751396201,1,-1,True
