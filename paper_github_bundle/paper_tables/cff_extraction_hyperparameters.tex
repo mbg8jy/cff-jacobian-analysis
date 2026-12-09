@@ -1,11 +1,27 @@
-% CFF extraction hyperparameters (Table I in the manuscript)
-%
-% Paste the complete APS/REVTeX LaTeX table here, including its \begin{table}
-% and \end{table} commands. Keeping the table in this dedicated file allows the
-% manuscript to include it with:
-%
-%   \input{paper_tables/cff_extraction_hyperparameters.tex}
-%
-% The numerical study configurations that should agree with this table are in
-% repeatable_pseudodata_study/configs/.
+\begin{table}[t]
+\centering
+\renewcommand{\arraystretch}{1.15}
+\caption{CFF extraction hyperparameters. \label{tab:hyperparameters}}
+\begin{ruledtabular}
+\begin{tabular}{lc}
+Parameter & Value \\
+\hline
+Trainable parameters & $\boldsymbol{\theta}=(\theta_1,\cdots,\theta_8)$ \\
+CFF parameterization & $\mb{p}=\boldsymbol{\theta} \cdot \mb{s}$ \\
+CFF scales $\mb{s}$ &
+$(1,1,1,150,1,1,1,150)$ \\
+Initialization &
+$\theta_i \sim \mathcal{U}(-0.3,\,0.3)$ \\
+Loss function &
+$\frac12\left\langle[(f_S)_a-y_{\rm data}]^2/\varepsilon^2_a\right\rangle$ \\[2px]
+\hline
+Optimizer & L-BFGS \\
+Learning rate & 1.0 \\
+Outer optimization steps & 200 \\
+Maximum iterations per step & 50 \\
+Line search & Strong Wolfe \\
+Number of replicas & 200
+\end{tabular}
+\end{ruledtabular}
+\end{table}
 
