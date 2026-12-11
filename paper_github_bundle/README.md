@@ -1,10 +1,7 @@
-# DVCS Jacobian-analysis paper bundle
+# DVCS Jacobian Analysis Auxiliary Content
 
-This directory is a curated, GitHub-ready subset of the working project. It
-contains the scripts, configurations, final vector figures, and compact tables
-needed to document the pseudodata and experimental studies in the paper. The
-manuscript PDF and large point-level/replica outputs are intentionally not
-duplicated here.
+This directory contains the scripts, configurations, final vector figures, and compact tables
+needed to document the pseudodata and experimental studies in the working paper "Which DVCS Observables Constrain Compton Form Factors?" (Meilin Ranjan, Brandon B. Le, Dustin Keller)
 
 ## Contents
 
