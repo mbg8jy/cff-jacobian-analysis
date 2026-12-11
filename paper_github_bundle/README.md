@@ -1,7 +1,7 @@
 # DVCS Jacobian Analysis Auxiliary Content
 
 This directory contains the scripts, configurations, final vector figures, and compact tables
-needed to document the pseudodata and experimental studies in the working paper "Which DVCS Observables Constrain Compton Form Factors?" (Meilin Ranjan, Brandon B. Le, Dustin Keller)
+needed to document the pseudodata and experimental studies in the working paper "Which DVCS Observables Constrain Compton Form Factors?" (Meilin Ranjan, Brandon B. Le, Dustin Keller).
 
 ## Contents
 
